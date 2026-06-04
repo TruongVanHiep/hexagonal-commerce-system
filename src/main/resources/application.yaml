@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: hexagonal-commerce-system
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/hexagonal_ecommerce_system?useSSL=false&serverTimezone=UTC
+    username: root
+    password: 123456
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  # --- THÊM ĐOẠN CẤU HÌNH JSP NÀY VÀO ---
+  mvc:
+    view:
+      prefix: /views/
+      suffix: .jsp
